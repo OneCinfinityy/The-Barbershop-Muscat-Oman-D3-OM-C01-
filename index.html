@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Barbershop | Precision Grooming &amp; Barber Studio in Muscat, Oman (D3-OM-C01)</title>
+  <meta name="description" content="The Barbershop (D3-OM-C01) in Muscat, Oman. Precision haircuts, skin fades, beard styling, hot towel shaves, and grooming services with fast online booking." />
+  <meta name="keywords" content="The Barbershop Muscat, Barber Shop Muscat Oman, Haircut and Beard Grooming Muscat, D3-OM-C01, Grooming Studio Oman" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:title" content="The Barbershop | Muscat, Oman" />
+  <meta property="og:description" content="Precision haircuts, beard grooming, hot towel rituals, and easy appointment booking in Muscat, Oman." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_OM" />
+
+  <!-- Local SEO JSON-LD BarberShop Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarberShop",
+    "name": "The Barbershop",
+    "description": "Precision haircuts, skin fades, beard grooming, and hot towel services in Muscat, Oman.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Muscat",
+      "addressCountry": "OM"
+    },
+    "areaServed": "Muscat, Oman",
+    "priceRange": "$$"
+  }
+  </script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            obsidian: {
+              950: '#090a0d',
+              900: '#101217',
+              800: '#181b22',
+              700: '#232833',
+            },
+            gilt: {
+              200: '#fde68a',
+              300: '#fcd34d',
+              400: '#eab308',
+              500: '#d97706',
+              600: '#b45309',
+              700: '#92400e',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* 3D Perspective & Depth Layering */
+    .perspective-stage {
+      perspective: 1250px;
+    }
+
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.3s ease;
+      will-change: transform;
+    }
+
+    .tilt-layer-mid {
+      transform: translateZ(24px);
+    }
+
+    .tilt-layer-top {
+      transform: translateZ(46px);
+    }
+
+    /* Glassmorphic Obsidian Panel */
+    .glass-obsidian {
+      background: rgba(24, 27, 34, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(251, 191, 36, 0.18);
+    }
+
+    /* Ambient Warm Gold/Bronze Glow Orbs */
+    .gold-aura {
+      background: radial-gradient(circle at 50% 50%, rgba(217, 119, 6, 0.2), rgba(9, 10, 13, 0) 70%);
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-obsidian-950 text-slate-100 font-sans antialiased selection:bg-gilt-400 selection:text-obsidian-950 overflow-x-hidden">
+
+  <!-- Ambient Background Depth -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="absolute -top-40 -right-28 w-[560px] h-[560px] rounded-full gold-aura"></div>
+    <div class="absolute top-1/2 -left-44 w-[500px] h-[500px] rounded-full gold-aura opacity-75"></div>
+  </div>
+
+  <!-- 1. Sticky Header -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-obsidian-950/90 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-3.5 gap-3">
+        <!-- Brand Name & Barber Emblem -->
+        <a href="#" class="flex items-center gap-3 group min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-gilt-300 via-gilt-400 to-gilt-600 flex items-center justify-center shadow-lg shadow-amber-600/25 shrink-0 group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5 text-obsidian-950" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243 4.243 3 3 0 004.243-4.243zm0-5.758a3 3 0 10-4.243-4.243 3 3 0 004.243 4.243z" />
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <span class="block text-base sm:text-lg font-extrabold tracking-tight text-white truncate">
+              The Barbershop
+            </span>
+            <span class="block text-[10px] sm:text-[11px] font-bold uppercase tracking-widest text-gilt-300 truncate">
+              Muscat, Oman • D3-OM-C01
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-300 shrink-0" aria-label="Primary Navigation">
+          <a href="#grooming-services" class="hover:text-gilt-300 transition-colors">Services</a>
+          <a href="#chair-packages" class="hover:text-gilt-300 transition-colors">Packages</a>
+          <a href="#muscat-location" class="hover:text-gilt-300 transition-colors">Muscat Studio</a>
+          <a href="#book-chair" class="hover:text-gilt-300 transition-colors">Book Chair</a>
+        </nav>
+
+        <!-- Primary CTA + Mobile Toggle -->
+        <div class="flex items-center gap-2.5 shrink-0">
+          <a href="#book-chair" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-gilt-300 via-gilt-400 to-gilt-500 text-obsidian-950 font-extrabold text-xs sm:text-sm shadow-lg shadow-amber-500/25 hover:brightness-110 active:scale-[0.98] transition-all">
+            <span>Book Appointment</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle Navigation Menu" aria-expanded="false" class="lg:hidden p-2.5 rounded-xl bg-obsidian-800 border border-white/10 text-slate-200 hover:text-gilt-300 transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-white/10 space-y-2">
+        <a href="#grooming-services" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-obsidian-800 hover:text-gilt-300">Services</a>
+        <a href="#chair-packages" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-obsidian-800 hover:text-gilt-300">Packages</a>
+        <a href="#muscat-location" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-obsidian-800 hover:text-gilt-300">Muscat Studio</a>
+        <a href="#book-chair" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-obsidian-800 hover:text-gilt-300">Book Chair</a>
+        <a href="#book-chair" class="block text-center mt-2 px-4 py-3 rounded-xl bg-gradient-to-r from-gilt-300 via-gilt-400 to-gilt-500 text-obsidian-950 font-extrabold text-sm">
+          Book Appointment
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+    <!-- 2. Hero Section with 3D-Layered Grooming Showcase Card -->
+    <section class="pt-12 pb-16 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+          <!-- Left Hero Copy -->
+          <div class="lg:col-span-7 space-y-6 reveal">
+            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-obsidian text-xs sm:text-sm font-bold text-gilt-200">
+              <span class="w-2 h-2 rounded-full bg-gilt-400 animate-ping"></span>
+              <span>Muscat, Oman • Precision Men's Grooming</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.07]">
+              Sharp Cuts, Clean Fades &amp; Classic Grooming at <span class="text-transparent bg-clip-text bg-gradient-to-r from-gilt-200 via-gilt-400 to-gilt-600">The Barbershop</span> in Muscat.
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+              Serving clients in <strong class="text-white font-semibold">Muscat, Oman</strong>, <strong class="text-white font-semibold">The Barbershop</strong> delivers tailored haircuts, crisp beard sculpting, hot towel shaves, and effortless mobile appointment booking so you never wait around without a plan.
+            </p>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+              <a href="#book-chair" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-gradient-to-r from-gilt-300 via-gilt-400 to-gilt-500 text-obsidian-950 font-extrabold text-base shadow-xl shadow-amber-500/25 hover:brightness-110 active:scale-[0.99] transition-all">
+                <span>Book Your Chair</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+              <a href="#grooming-services" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl glass-obsidian text-white font-bold text-base hover:border-gilt-400/50 transition-all">
+                <span>Explore Grooming Menu</span>
+              </a>
+            </div>
+
+            <!-- Studio Highlights -->
+            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-xl">
+              <div>
+                <p class="text-2xl sm:text-3xl font-black text-gilt-300">Tailored</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Cuts &amp; Beard Lines</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-black text-white">Hygienic</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Sanitized Tools Daily</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-black text-gilt-300">Instant</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Slot Request Online</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 3D-Layered Grooming Pass Card -->
+          <div class="lg:col-span-5 perspective-stage reveal">
+            <div class="tilt-card relative rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-obsidian-800 via-obsidian-900 to-obsidian-950 border border-gilt-400/30 shadow-2xl shadow-black/80">
+
+              <!-- Top Floating 3D Layer -->
+              <div class="tilt-layer-top flex items-center justify-between gap-3 mb-6">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-gilt-500/20 border border-gilt-400/35 text-gilt-200 text-xs font-extrabold uppercase tracking-wider">
+                  Chair Menu Preview
+                </span>
+                <span class="px-3 py-1 rounded-lg bg-gilt-600/25 border border-gilt-500/35 text-gilt-300 text-xs font-bold">
+                  Muscat, Oman
+                </span>
+              </div>
+
+              <!-- Mid 3D Floating Crisp Light Surface Card -->
+              <div class="tilt-layer-mid rounded-2xl bg-slate-50 text-obsidian-950 p-5 sm:p-6 shadow-2xl border border-amber-100">
+                <div class="flex items-start justify-between gap-4 border-b border-slate-200 pb-4">
+                  <div>
+                    <p class="text-xs font-extrabold uppercase tracking-wider text-gilt-700">The Barbershop • Oman</p>
+                    <h2 class="text-xl font-black text-obsidian-950 mt-0.5">Signature Grooming</h2>
+                  </div>
+                  <div class="w-12 h-12 rounded-2xl bg-obsidian-950 text-gilt-300 flex items-center justify-center shrink-0 shadow-md">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121" />
+                    </svg>
+                  </div>
+                </div>
+
+                <!-- Layered Service Highlights -->
+                <div class="space-y-3 my-4">
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-obsidian-950">Precision Haircut &amp; Fade</p>
+                      <p class="text-xs text-slate-600">Scissor work, skin &amp; taper fades, styling finish</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-amber-100 text-gilt-700">Popular</span>
+                  </div>
+
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-obsidian-950">Beard Sculpt &amp; Razor Lineup</p>
+                      <p class="text-xs text-slate-600">Symmetrical trim, conditioning oil &amp; crisp edges</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-amber-100 text-gilt-700">Sharp</span>
+                  </div>
+
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-obsidian-950">Hot Towel &amp; Facial Refresh</p>
+                      <p class="text-xs text-slate-600">Warm steam towel, soothing balm &amp; clean finish</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-obsidian-950 text-gilt-200">Relax</span>
+                  </div>
+                </div>
+
+                <div class="pt-2 flex items-center justify-between text-xs font-bold text-slate-600">
+                  <span>Muscat Local Grooming</span>
+                  <a href="#book-chair" class="text-gilt-700 hover:text-obsidian-950 underline underline-offset-4">Reserve Slot &rarr;</a>
+                </div>
+              </div>
+
+              <!-- Base Layer Footer Strip -->
+              <div class="mt-5 flex items-center justify-between text-xs text-slate-400 px-1">
+                <span>Hair • Beard • Shave • Care</span>
+                <span class="text-gilt-300 font-bold">Mobile Ready</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Services Section -->
+    <section id="grooming-services" class="py-16 sm:py-24 border-t border-white/10 bg-obsidian-900/65">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center mb-14 reveal">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-gilt-300">Grooming Services</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">
+            Crafted for Clean Lines &amp; Everyday Confidence
+          </h2>
+          <p class="text-slate-300 mt-3 text-base sm:text-lg">
+            Whether you want a fresh weekly trim, a sharp event fade, or a complete beard and towel ritual in Muscat, every session is focused on clean detail.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 perspective-stage">
+          <!-- Service 1 -->
+          <article class="tilt-card reveal rounded-3xl glass-obsidian p-7 sm:p-8 shadow-2xl flex flex-col justify-between">
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gilt-300 to-gilt-600 text-obsidian-950 flex items-center justify-center shadow-lg shadow-amber-600/20 mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-gilt-300">Hair &amp; Fades</span>
+              <h3 class="text-2xl font-black text-white mt-1">Custom Haircuts &amp; Fades</h3>
+              <p class="text-slate-300 mt-3 text-sm sm:text-base leading-relaxed">
+                Clean transitions, balanced proportions, and styles suited to your hair texture and daily routine.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-200">
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-gilt-400"></span><span>Skin fades, drop fades &amp; classic scissor cuts</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-gilt-400"></span><span>Neck &amp; temple detailing with matte styling</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-gilt-400"></span><span>Consistent results for regulars &amp; new guests</span></li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-white/10">
+              <a href="#book-chair" class="inline-flex items-center gap-2 text-sm font-extrabold text-gilt-300 hover:text-gilt-200">
+                <span>Book Haircut</span><span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 2 -->
+          <article id="chair-packages" class="tilt-card reveal rounded-3xl glass-obsidian p-7 sm:p-8 shadow-2xl border-2 border-gilt-400/50 flex flex-col justify-between relative">
+            <div class="tilt-layer-top absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-gradient-to-r from-gilt-300 to-gilt-500 text-obsidian-950 text-xs font-extrabold uppercase tracking-wider shadow-md">
+              Most Requested
+            </div>
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-obsidian-950 border border-gilt-400/40 text-gilt-300 flex items-center justify-center shadow-lg mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-gilt-300">Beard &amp; Hot Towel</span>
+              <h3 class="text-2xl font-black text-white mt-1">Beard Sculpt &amp; Shave Ritual</h3>
+              <p class="text-slate-300 mt-3 text-sm sm:text-base leading-relaxed">
+                Defined cheek and jaw lines, steam towel preparation, and soothing skin care for a crisp, comfortable finish.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-200">
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-gilt-400"></span><span>Beard shaping, trim &amp; straight-razor lineup</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-gilt-400"></span><span>Warm towel compress &amp; post-shave care</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-gilt-400"></span><span>Hydrating beard oil &amp; softness treatment</span></li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-white/10">
+              <a href="#book-chair" class="inline-flex items-center gap-2 text-sm font-extrabold text-gilt-300 hover:text-gilt-200">
+                <span>Book Beard &amp; Shave</span><span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="tilt-card reveal rounded-3xl glass-obsidian p-7 sm:p-8 shadow-2xl flex flex-col justify-between">
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gilt-300 to-gilt-600 text-obsidian-950 flex items-center justify-center shadow-lg shadow-amber-600/20 mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-gilt-300">Complete Combo</span>
+              <h3 class="text-2xl font-black text-white mt-1">Full Grooming Package</h3>
+              <p class="text-slate-300 mt-3 text-sm sm:text-base leading-relaxed">
+                Everything together in one smooth visit—ideal before work weeks, meetings, travel, or special occasions in Muscat.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-200">
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-gilt-400"></span><span>Haircut + beard trim &amp; crisp detailing</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-gilt-400"></span><span>Refreshing wash &amp; hot towel finish</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-gilt-400"></span><span>Priority appointment slot request</span></li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-white/10">
+              <a href="#book-chair" class="inline-flex items-center gap-2 text-sm font-extrabold text-gilt-300 hover:text-gilt-200">
+                <span>Book Full Package</span><span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Muscat Location & Value Section -->
+    <section id="muscat-location" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl glass-obsidian p-8 sm:p-12 lg:p-14 reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-6 space-y-5">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-gilt-500/20 border border-gilt-400/35 text-gilt-200 text-xs font-extrabold uppercase tracking-wider">
+                Muscat, Oman • Local Presence
+              </span>
+              <h2 class="text-3xl sm:text-4xl font-black text-white leading-tight">
+                Easy to Find on Google &amp; Simple to Book from Your Phone
+              </h2>
+              <p class="text-slate-300 text-base leading-relaxed">
+                In <strong class="text-white">Muscat, Oman</strong>, customers search on mobile for nearby grooming spots, check services in seconds, and prefer quick confirmation. Having a dedicated, fast-loading website gives <strong class="text-white">The Barbershop</strong> a clear place to turn local searches into booked chairs.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <div class="p-4 rounded-2xl bg-obsidian-950/80 border border-white/10">
+                  <p class="text-gilt-300 font-extrabold text-sm">Local Muscat Search Ready</p>
+                  <p class="text-xs text-slate-300 mt-1">Structured for people searching barbershops and grooming in Muscat.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-obsidian-950/80 border border-white/10">
+                  <p class="text-gilt-300 font-extrabold text-sm">Clear Service Menu</p>
+                  <p class="text-xs text-slate-300 mt-1">Clients see haircuts, beard care, and combos upfront before arriving.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-obsidian-950/80 border border-white/10">
+                  <p class="text-gilt-300 font-extrabold text-sm">Mobile-First Speed</p>
+                  <p class="text-xs text-slate-300 mt-1">Built to load quickly on smartphones across Oman networks.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-obsidian-950/80 border border-white/10">
+                  <p class="text-gilt-300 font-extrabold text-sm">Direct Slot Requests</p>
+                  <p class="text-xs text-slate-300 mt-1">Visitors pick their service and preferred time in under a minute.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6">
+              <div class="rounded-2xl bg-obsidian-950/90 border border-white/10 p-6 sm:p-8 space-y-5">
+                <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                  <div>
+                    <h3 class="text-lg font-extrabold text-white">Studio Hours &amp; Location</h3>
+                    <p class="text-xs text-slate-400 mt-0.5">The Barbershop • Muscat, Sultanate of Oman</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-gilt-500/20 text-gilt-200 text-xs font-extrabold">Muscat, OM</span>
+                </div>
+
+                <div class="space-y-3 text-sm">
+                  <div class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-900 border border-white/5">
+                    <span class="font-bold text-white">Saturday – Thursday</span>
+                    <span class="font-extrabold text-gilt-300">9:30 AM – 10:30 PM</span>
+                  </div>
+                  <div class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-900 border border-white/5">
+                    <span class="font-bold text-white">Friday</span>
+                    <span class="font-extrabold text-gilt-300">2:00 PM – 10:30 PM</span>
+                  </div>
+                  <div class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-900 border border-white/5">
+                    <span class="font-bold text-white">City</span>
+                    <span class="font-extrabold text-slate-200">Muscat, Oman</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Interactive Booking / Inquiry Form -->
+    <section id="book-chair" class="py-16 sm:py-24 border-t border-white/10 bg-obsidian-900/55">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div class="lg:col-span-5 space-y-5 reveal">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-gilt-300">Appointment Desk</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-white">
+              Request Your Chair Slot in Muscat
+            </h2>
+            <p class="text-slate-300 text-base leading-relaxed">
+              Select your preferred grooming service and time window below to test the live booking experience for <strong class="text-white">The Barbershop</strong>.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 reveal">
+            <div class="rounded-3xl bg-slate-50 text-obsidian-950 p-6 sm:p-10 shadow-2xl border border-white">
+              <form id="barber-booking-form" class="space-y-5" novalidate>
+                <div class="border-b border-slate-200 pb-4">
+                  <h3 class="text-2xl font-black text-obsidian-950">Chair Booking Form</h3>
+                  <p class="text-sm text-slate-500 mt-1">Quick appointment request for The Barbershop in Muscat, Oman.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="client-name" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
+                    <input type="text" id="client-name" name="fullName" required placeholder="e.g. Tariq Al Harthy" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-obsidian-950 text-sm focus:outline-none focus:ring-2 focus:ring-gilt-500" />
+                  </div>
+                  <div>
+                    <label for="client-phone" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">WhatsApp / Phone *</label>
+                    <input type="tel" id="client-phone" name="phoneNumber" required placeholder="e.g. +968 7937 6099" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-obsidian-950 text-sm focus:outline-none focus:ring-2 focus:ring-gilt-500" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="client-service" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Service</label>
+                    <select id="client-service" name="service" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-obsidian-950 text-sm focus:outline-none focus:ring-2 focus:ring-gilt-500">
+                      <option value="Custom Haircut & Fade">Custom Haircut &amp; Fade</option>
+                      <option value="Beard Sculpt & Shave Ritual">Beard Sculpt &amp; Shave Ritual</option>
+                      <option value="Full Grooming Package">Full Grooming Package</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="client-time" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Preferred Time</label>
+                    <select id="client-time" name="preferredTime" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-obsidian-950 text-sm focus:outline-none focus:ring-2 focus:ring-gilt-500">
+                      <option value="Morning (9:30 AM – 12:30 PM)">Morning (9:30 AM – 12:30 PM)</option>
+                      <option value="Afternoon (1:00 PM – 5:30 PM)">Afternoon (1:00 PM – 5:30 PM)</option>
+                      <option value="Evening (6:00 PM – 10:30 PM)">Evening (6:00 PM – 10:30 PM)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="client-notes" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Style Notes</label>
+                  <textarea id="client-notes" name="notes" rows="3" placeholder="Any style preference or preferred day..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-obsidian-950 text-sm focus:outline-none focus:ring-2 focus:ring-gilt-500"></textarea>
+                </div>
+
+                <p id="barber-form-error" class="hidden text-xs font-bold text-red-600 bg-red-50 border border-red-200 px-4 py-2.5 rounded-xl">
+                  Please enter your name and WhatsApp/phone number to submit your slot request.
+                </p>
+
+                <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-gilt-300 via-gilt-400 to-gilt-500 hover:brightness-105 text-obsidian-950 font-black text-base shadow-lg shadow-amber-500/25 transition-all">
+                  Confirm Chair Request
+                </button>
+              </form>
+
+              <div id="barber-form-confirmation" class="hidden py-8 text-center space-y-5">
+                <div class="w-16 h-16 rounded-2xl bg-amber-100 text-gilt-700 flex items-center justify-center mx-auto">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div class="space-y-2">
+                  <span class="inline-block px-3.5 py-1 rounded-full bg-amber-100 text-gilt-700 text-xs font-extrabold uppercase tracking-wider">
+                    Slot Request Logged • Muscat, Oman
+                  </span>
+                  <h3 class="text-2xl font-black text-obsidian-950">Booked In, <span id="confirmed-client-name">Guest</span>!</h3>
+                  <p class="text-slate-600 text-sm sm:text-base max-w-md mx-auto">
+                    Your request for <strong id="confirmed-client-service" class="text-obsidian-950">Custom Haircut &amp; Fade</strong> (<span id="confirmed-client-time" class="font-semibold text-obsidian-950">Morning</span>) has been recorded for <strong class="text-obsidian-950">The Barbershop</strong> in Muscat.
+                  </p>
+                </div>
+                <button id="barber-reset-btn" type="button" class="px-6 py-3 rounded-xl bg-obsidian-950 text-white text-sm font-extrabold hover:bg-obsidian-800 transition-colors">
+                  Book Another Slot
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer with Single-Line Credit -->
+  <footer class="border-t border-white/10 bg-obsidian-950 pt-12 pb-8 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-white/10">
+        <div>
+          <span class="text-xl font-black text-white tracking-tight">The Barbershop</span>
+          <p class="text-sm text-slate-400 mt-1.5">
+            Muscat, Sultanate of Oman • D3-OM-C01
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-6 text-sm font-semibold text-slate-300">
+          <a href="#grooming-services" class="hover:text-gilt-300 transition-colors">Services</a>
+          <a href="#chair-packages" class="hover:text-gilt-300 transition-colors">Packages</a>
+          <a href="#muscat-location" class="hover:text-gilt-300 transition-colors">Muscat Studio</a>
+          <a href="#book-chair" class="hover:text-gilt-300 transition-colors">Book Chair</a>
+        </div>
+      </div>
+
+      <!-- Bottom-Most Line Containing ONLY Designed by OneC Infinity -->
+      <div class="pt-6 text-center text-xs font-medium text-slate-400">
+        Designed by OneC Infinity
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      document.querySelectorAll('.tilt-card').forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const rotateX = (((e.clientY - rect.top) - rect.height / 2) / (rect.height / 2)) * -5;
+          const rotateY = (((e.clientX - rect.left) - rect.width / 2) / (rect.width / 2)) * 5;
+          card.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-4px)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'rotateX(0deg) rotateY(0deg) translateY(0px)';
+        });
+      });
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+      const form = document.getElementById('barber-booking-form');
+      const confirmation = document.getElementById('barber-form-confirmation');
+      const errorMsg = document.getElementById('barber-form-error');
+      const resetBtn = document.getElementById('barber-reset-btn');
+
+      if (form && confirmation) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const nameVal = document.getElementById('client-name').value.trim();
+          const phoneVal = document.getElementById('client-phone').value.trim();
+          const serviceVal = document.getElementById('client-service').value;
+          const timeVal = document.getElementById('client-time').value;
+
+          if (!nameVal || !phoneVal) {
+            errorMsg.classList.remove('hidden');
+            return;
+          }
+          errorMsg.classList.add('hidden');
+          document.getElementById('confirmed-client-name').textContent = nameVal;
+          document.getElementById('confirmed-client-service').textContent = serviceVal;
+          document.getElementById('confirmed-client-time').textContent = timeVal;
+
+          form.classList.add('hidden');
+          confirmation.classList.remove('hidden');
+        });
+      }
+
+      if (resetBtn && form && confirmation) {
+        resetBtn.addEventListener('click', () => {
+          form.reset();
+          confirmation.classList.add('hidden');
+          form.classList.remove('hidden');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
